@@ -1,0 +1,13 @@
+flask
+pandas
+scikit-learn
+xgboost
+tensorflow
+neo4j
+python-dotenv
+flask-cors
+numpy
+matplotlib
+seaborn
+imbalanced-learn
+flask-socketio
